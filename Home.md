@@ -4,4 +4,4 @@
 
 ***
 
-
+Instead of hexagon shaped cells, I'm using rectangle shaped cells. Tha way I can have a square-shaped game board instead of a rhombus-shaped one. A square game board is a nicer design for a screen. 
