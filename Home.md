@@ -1,3 +1,3 @@
 # An implementation of the game [Hex](https://en.wikipedia.org/wiki/Hex_(board_game)) using the Godot game engine.
 
-![](https://github.com/zoth/rec-hex/blob/master/scenes/rec_hex_board.svg)
+![](https://github.com/zoth/rec-hex/blob/master/scenes/rec_hex_board.svg width="48")
