@@ -6,3 +6,5 @@ Instead of hexagon shaped cells, I'm using rectangle shaped cells. That way I ca
 
 So that's why I call this project rec-hex.
 ***
+### Rules
+One player is assigned light gray and the other gets dark gray. Players take turns setting their color in an unassigned cell. The goal of each player is to form a connected path that links their sides of the board. Light gray will try to connect the left and right sides and dark gray will try to connect the top and bottom sides.
