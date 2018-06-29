@@ -4,4 +4,4 @@
 
 ***
 
-Instead of hexagon shaped cells, I'm using rectangle shaped cells. That way I can have a square-shaped game board instead of a rhombus-shaped one like you usually see with Hex games. A square game board is a nicer design for a screen. So tha's why I call this project rec-hex.
+Instead of hexagon shaped cells, I'm using rectangle shaped cells. That way I can have a square-shaped game board instead of a rhombus-shaped one like you usually see with Hex games. A square game board is a nicer design for a screen. So that's why I call this project rec-hex.
