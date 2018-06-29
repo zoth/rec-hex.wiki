@@ -2,7 +2,7 @@
 ## An implementation of the game [Hex](https://en.wikipedia.org/wiki/Hex_(board_game)) using the Godot game engine.
 <img src="https://github.com/zoth/rec-hex/blob/master/scenes/rec_hex_board.svg" width="200">
 
-Instead of hexagon shaped cells, I'm using rectangle shaped cells. That way I can have a square-shaped game board instead of a rhombus-shaped one like you usually see with Hex games. A square game board is a nicer design for a screen. 
+Instead of hexagon shaped cells, I'm using rectangle shaped cells. That way I can have a square-shaped game board instead of the rhombus-shaped one like you usually see with Hex games. A square game board is a nicer design for a screen. 
 
 So that's why I call this project rec-hex.
 ***
